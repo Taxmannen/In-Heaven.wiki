@@ -2,8 +2,7 @@
 1. Klicka på **New Issue**
 ![skarmklipp](https://user-images.githubusercontent.com/16019589/49458639-824a0900-f7ed-11e8-9d52-f5b40e65ba17.PNG)
 
-   (Optional)
-1. Välj en Template som passar det du vill skapa.
+1. **(Kanske inte behövs göras)** Välj en Template som passar det du vill skapa.
 ![skarmklipp2](https://user-images.githubusercontent.com/16019589/49459087-86c2f180-f7ee-11e8-91fc-0d221cae266f.PNG)
 
 1. Skriv ner all information som rör "Issue". Lägg till **Labels** som hör till den.
