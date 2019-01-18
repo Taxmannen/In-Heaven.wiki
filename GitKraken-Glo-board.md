@@ -6,6 +6,7 @@ Nackdelar:
 * Behöver använda filters och ett bra namn struktur för alla Issues
   *  Om man inte har ett filter så kommer boarden se väldigt stora ut. 
 * Ingen synkronesering med githubs egna Projects Boards
+* Om man close Issue så försvinner den från Gitkraken Glo Board. 
 
 Fördelar: 
 * Allt finns på Gitkraken, och Github.
