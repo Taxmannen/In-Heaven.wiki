@@ -5,7 +5,7 @@
 1. **(Kanske inte behövs göras)** Välj en Template som passar det du vill skapa.
 ![skarmklipp2](https://user-images.githubusercontent.com/16019589/49459087-86c2f180-f7ee-11e8-91fc-0d221cae266f.PNG)
 
-1. Skriv ner all information som rör "Issue". Lägg till **Labels** som hör till den.
+1. Skriv ner all information som rör Uppgiften eller kortet du vill skapa. Lägg till de **Labels** som hör till den.
 ![skarmklipp3](https://user-images.githubusercontent.com/16019589/49459217-d3a6c800-f7ee-11e8-95d8-af97721b7742.PNG)
 
 1. Klicka sen på **Projects(Board/Tavla)**, lägg till i de projects den kommer vara i.
