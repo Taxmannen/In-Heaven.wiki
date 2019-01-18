@@ -10,3 +10,4 @@ Nackdelar:
 Fördelar: 
 * Allt finns på Gitkraken, och Github.
 * Ser snyggt ut. Och mycket närmare Trello i still när man tittar på ett Issue. 
+* Kan skapa Issues som sen hamnar uppe på Github
