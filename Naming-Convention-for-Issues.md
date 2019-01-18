@@ -8,3 +8,4 @@ Welcome to the In-Heaven!
 
 * **[Planning]** - Plannera inför implementation av Uppgiften
 
+* **[Design]** - Beslut/förslag hur en del i spelet ska vara
